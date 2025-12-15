@@ -1,8 +1,4 @@
-# Documento del Proyecto - Formula-Hub1
 
----
-
-## Portada
 
 **Nombre del Proyecto:** Formula-Hub1
 
