@@ -33,8 +33,8 @@
 | Parody Quirós, Alejandro | 54 | 45 | 862 | 795 | 124 | 38 | 7 | Upload from GitHub/Zip + Fakenodo | H |
 | Cantalejo Gómez, Olga | 63 | 20 | 1,347 | 545 | 417 | 29 | 9 | Advanced dataset search + newdataset + Despliegue | M |
 | Gallero Rodríguez, Carlos | 53 | 15 | 119 | 396 | 98 | 12 | 8 | Comments on datasets + newdataset | L |
-| Baladrón Caballero, Álvaro | 55 | 20 | 2,105 | 1,479 | 949 | 55 | 6 | Create communities + Community notifications | M |
-| de la Calle González, Marta | 50 | 17 | 365 | 0 | 294 | 10 | 6 | Recover my password | L |
+| Baladrón Caballero, Álvaro | 54 | 20 | 2,105 | 1,479 | 949 | 55 | 6 | Create communities + Community notifications | M |
+| de la Calle González, Marta | 52 | 17 | 365 | 0 | 294 | 10 | 6 | Recover my password | L |
 
 **Enlaces a evidencias:**
 - [Commits del proyecto](https://github.com/Formula-hub1/formula-hub1/commits/trunk)
